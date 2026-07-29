@@ -18,10 +18,24 @@ function ProjectCard({ project }) {
             className="h-full w-full object-cover transition-transform duration-700 group-hover/item:scale-[1.04]"
           />
         ) : (
-          <div className="flex h-full items-center justify-center bg-linear-to-br from-zinc-100 to-zinc-200 dark:from-zinc-900 dark:to-zinc-800">
+          <div className="flex h-full flex-col justify-between bg-linear-to-br from-zinc-100 to-zinc-200 p-4 dark:from-zinc-900 dark:to-zinc-800">
             <span className="text-2xl font-black text-zinc-300 dark:text-zinc-700">
               {project.name.charAt(0)}
             </span>
+            {project.metrics?.length > 0 && (
+              <div className="grid grid-cols-2 gap-2">
+                {project.metrics.map((metric) => (
+                  <div key={metric.label} className="min-w-0">
+                    <p className="text-[15px] font-black tracking-tight text-zinc-800 dark:text-zinc-100">
+                      {metric.value}
+                    </p>
+                    <p className="mt-0.5 text-[9px] font-bold tracking-[0.14em] text-zinc-500 uppercase">
+                      {metric.label}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            )}
           </div>
         )}
       </div>
@@ -47,7 +61,7 @@ function ProjectCard({ project }) {
         <p className="line-clamp-2 text-[17px] leading-[1.2] font-extrabold tracking-tight text-zinc-900 transition-colors group-hover/item:text-zinc-700 dark:text-white dark:group-hover/item:text-zinc-100">
           {project.name}
         </p>
-        <p className="mt-2 text-[12px] leading-[1.55] font-medium text-zinc-600 dark:text-zinc-400">
+        <p className="mt-2 line-clamp-2 text-[12px] leading-[1.55] font-medium text-zinc-600 dark:text-zinc-400">
           {project.summary ?? project.description}
         </p>
 
@@ -67,8 +81,8 @@ function ProjectCard({ project }) {
           )}
         </div>
 
-        {externalHref ? (
-          <div className="mt-auto pt-3">
+        <div className="mt-auto pt-3">
+          {externalHref ? (
             <a
               href={externalHref}
               target="_blank"
@@ -78,9 +92,7 @@ function ProjectCard({ project }) {
               {project.ctaLabel}
               <ArrowUpRight className="h-3 w-3 transition-transform group-hover/cta:-translate-y-0.5 group-hover/cta:translate-x-0.5" />
             </a>
-          </div>
-        ) : (
-          <div className="mt-auto pt-3">
+          ) : (
             <Link
               to="/projects"
               className="group/cta flex w-full items-center justify-center gap-1.5 rounded-xl bg-zinc-900 px-3 py-2 text-[11px] font-bold tracking-wide text-white transition-all active:scale-[0.98] dark:bg-white dark:text-zinc-900"
@@ -88,8 +100,8 @@ function ProjectCard({ project }) {
               {project.ctaLabel}
               <ArrowUpRight className="h-3 w-3 transition-transform group-hover/cta:-translate-y-0.5 group-hover/cta:translate-x-0.5" />
             </Link>
-          </div>
-        )}
+          )}
+        </div>
       </div>
     </div>
   );

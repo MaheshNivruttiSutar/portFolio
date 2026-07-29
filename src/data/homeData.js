@@ -4,8 +4,8 @@ export const profile = {
   title: "Senior Software QA Engineer I",
   location: "Hyderabad, India",
   phone: "+91-9637811336",
-  learning: "Playwright & AI Testing",
-  bio: "Software QA Engineer with 4+ years of experience in test automation, integration testing, and quality engineering for cloud-based applications. Experienced in designing scalable automation frameworks using Playwright, WebdriverIO, and Selenium with JavaScript/TypeScript. Skilled in UI, API, regression, and integration testing with a strong focus on automation-first and shift-left testing practices. Experienced in leveraging AI-assisted tools such as Cursor, GitHub Copilot, and ChatGPT for test case generation, impact analysis, and automation development.",
+  learning: "Frontend Development",
+  bio: "QA engineer focused on automation-first quality for cloud integrations. I design Playwright and WebdriverIO frameworks, strengthen API and regression coverage, and use AI tools to move testing earlier in the delivery cycle.",
   social: {
     github: "https://github.com/MaheshNivruttiSutar",
     linkedin: "https://linkedin.com/in/mahesh-sutar",
@@ -20,6 +20,16 @@ export const education = {
   endDate: "Jun 2020",
   grade: "78.25%",
 };
+
+/** Tools that should read first — your hiring signal in ~3 seconds. */
+export const primarySkills = [
+  "Playwright",
+  "WebdriverIO",
+  "TypeScript",
+  "Selenium",
+  "API Testing",
+  "CI/CD",
+];
 
 export const skillGroups = [
   {
@@ -124,6 +134,10 @@ export const projects = [
     category: "Test Automation · 3 months",
     summary:
       "Automated previously restricted backlog test cases with dynamic resource creation, validation, and real-time monitoring.",
+    metrics: [
+      { label: "Validation", value: "Hours → mins" },
+      { label: "Mentored", value: "2 interns" },
+    ],
     highlights: [
       "Designed and implemented automation for previously restricted backlog test cases by developing innovative solutions, overcoming prior framework limitations.",
       "Automated DND test cases to enable dynamic resource creation, validation, and monitoring — reducing validation time from hours to minutes.",
@@ -142,6 +156,10 @@ export const projects = [
     category: "Test Management · 10 days",
     summary:
       "Migrated 1,000+ test cases from TestRail to Zephyr with 100% data accuracy using custom automation scripts.",
+    metrics: [
+      { label: "Migrated", value: "1,000+ cases" },
+      { label: "Accuracy", value: "100%" },
+    ],
     highlights: [
       "Migrated 1,000+ test cases from TestRail to Zephyr with 100% data accuracy and completeness.",
       "Developed and executed a Google Apps Script to handle test cases with multiple tags, ensuring proper CSV formatting for migration.",
@@ -160,6 +178,10 @@ export const projects = [
     category: "Test Automation · 6 months",
     summary:
       "Spearheaded automation of 6,000+ backlog test cases, reducing manual regression effort by 40%.",
+    metrics: [
+      { label: "Automated", value: "6,000+ cases" },
+      { label: "Manual effort", value: "−40%" },
+    ],
     highlights: [
       "Spearheaded the automation of 6,000+ backlog test cases, reducing manual regression effort by 40% and accelerating release readiness.",
       "Automated an average of 20+ test cases per week, consistently contributing to improved test coverage and productivity.",

@@ -8,7 +8,7 @@ import FeaturedProjects from "../components/home/FeaturedProjects";
 export default function HomePage() {
   return (
     <div className="grid grow grid-cols-1 gap-4 md:gap-6 lg:grid-cols-12 lg:items-start">
-      <div className="min-h-[300px] lg:col-span-7 lg:self-start">
+      <div className="min-h-75 lg:col-span-7 lg:self-start">
         <ProfileCard />
       </div>
 
