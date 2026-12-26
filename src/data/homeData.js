@@ -1,11 +1,11 @@
 export const profile = {
   initials: "MS",
   name: "Mahesh Nivrutti Sutar",
-  title: "Senior Software QA Engineer I",
+  title: "Senior Software Engineer I",
   location: "Hyderabad, India",
   phone: "+91-9637811336",
-  learning: "Frontend Development",
-  bio: "QA engineer focused on automation-first quality for cloud integrations. I design Playwright and WebdriverIO frameworks, strengthen API and regression coverage, and use AI tools to move testing earlier in the delivery cycle.",
+  learning: "Full-stack product work",
+  bio: "Senior Software Engineer in Celigo R&D Engineering — internal transfer from Senior Software QA Engineer I. I spent years automating and validating cloud integrations with Playwright and WebdriverIO; now I own building features end-to-end, using that systems depth (and AI-assisted tooling) to ship reliable product work faster.",
   social: {
     github: "https://github.com/MaheshNivruttiSutar",
     linkedin: "https://linkedin.com/in/mahesh-sutar",
@@ -62,12 +62,25 @@ export const skillGroups = [
 
 export const experiences = [
   {
+    id: 5,
+    company: "CELIGO",
+    role: "Senior Software Engineer I",
+    location: "Hyderabad, India",
+    startDate: "Jul 2026",
+    endDate: null,
+    highlights: [
+      "Internal transfer into R&D Engineering (effective 13 Jul 2026) from Senior Software QA Engineer I — same level, engineering track.",
+      "Applying deep product and integration knowledge from years of QA automation to own feature work end-to-end in Engineering.",
+      "Continuing to use AI-assisted workflows (Cursor, Copilot) to move faster from design discussions to working code.",
+    ],
+  },
+  {
     id: 1,
     company: "CELIGO",
     role: "Senior Software QA Engineer I",
     location: "Hyderabad, India",
     startDate: "Mar 2026",
-    endDate: null,
+    endDate: "Jun 2026",
     highlights: [
       "Driving an automation-first QA strategy using Playwright and WebdriverIO to maintain high automation coverage and stable regression pipelines.",
       "Applying AI-assisted testing using Cursor for test case generation, impact analysis, and predictive bug detection.",
@@ -128,6 +141,39 @@ export const experiences = [
 ];
 
 export const projects = [
+  {
+    id: 4,
+    name: "WatchLog",
+    category: "Full-Stack · Personal Project",
+    summary:
+      "Personal movie & book watchlist with real session-based auth (not fake localStorage login).",
+    metrics: [],
+    highlights: [
+      "Search movies (TMDB) and books, then save a personal watchlist behind protected routes.",
+      "Sign up, log in, and log out with HttpOnly session cookies; passwords hashed with bcrypt in MongoDB.",
+      "English + Hindi i18n and light/dark theme on a React + TypeScript + Vite frontend (TanStack Query, Tailwind).",
+      "Split deploy: Vite frontend on Vercel, Express API + MongoDB Atlas on Render — production browser traffic hits same-origin /api/* on Vercel, rewritten to Render so session cookies stay first-party.",
+      "Built in stages: client watchlist + search → auth moved from client storage to Express sessions → Render API + Vercel rewrite for production signup/login.",
+    ],
+    image: null,
+    tech: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Express",
+      "MongoDB",
+      "Session Auth",
+      "Vercel",
+      "Render",
+      "TanStack Query",
+      "Tailwind",
+      "i18n",
+      "Vitest",
+    ],
+    github: "https://github.com/MaheshNivruttiSutar/watchlog-app",
+    liveUrl: "https://watchlog-app.vercel.app",
+    ctaLabel: "Live Demo",
+  },
   {
     id: 1,
     name: "DND Automation Project",

@@ -1,3 +1,5 @@
+import { ArrowUpRight } from "lucide-react";
+import { GithubIcon } from "../components/ui/SocialIcons";
 import { projects } from "../data/homeData";
 
 export default function ProjectPage() {
@@ -6,7 +8,7 @@ export default function ProjectPage() {
       <div className="space-y-2">
         <h1 className="text-3xl font-black tracking-tight text-zinc-900 dark:text-white">Projects</h1>
         <p className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
-          QA automation and test management initiatives across Celigo.
+          QA automation and test management at Celigo, plus personal full-stack work.
         </p>
       </div>
 
@@ -63,6 +65,33 @@ export default function ProjectPage() {
                 </span>
               ))}
             </div>
+
+            {(project.liveUrl || project.github) && (
+              <div className="mt-5 flex flex-wrap items-center gap-2">
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="group/cta inline-flex items-center gap-1.5 rounded-xl bg-zinc-900 px-3 py-2 text-[11px] font-bold tracking-wide text-white transition-all active:scale-[0.98] dark:bg-white dark:text-zinc-900"
+                  >
+                    Live Demo
+                    <ArrowUpRight className="h-3 w-3 transition-transform group-hover/cta:-translate-y-0.5 group-hover/cta:translate-x-0.5" />
+                  </a>
+                )}
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl border surface-border-subtle bg-white/80 px-3 py-2 text-[11px] font-bold tracking-wide text-zinc-700 transition-colors hover:bg-zinc-100 hover:text-zinc-900 dark:bg-zinc-900/50 dark:text-zinc-300 dark:hover:bg-zinc-800/50 dark:hover:text-white"
+                  >
+                    <GithubIcon className="h-3 w-3" />
+                    GitHub
+                  </a>
+                )}
+              </div>
+            )}
           </article>
         ))}
       </div>
